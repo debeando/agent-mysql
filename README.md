@@ -15,12 +15,12 @@ docker run \
 	--name debeando-agent-mysql \
 	--env DEBUG=true \
 	--env INTERVAL=10 \
-	--env INFLUXDB_HOST="http://com-env-influxdb-observability-node01.aws.com" \
-	--env INFLUXDB_TOKEN="abc123cde456==" \
-	--env MYSQL_HOST="com-env-mysql-stack-node01.aws.com" \
+	--env INFLUXDB_HOST="http://influxdb.example.com:8086" \
+	--env INFLUXDB_TOKEN="<influxdb-token>" \
+	--env MYSQL_HOST="mysql.example.com" \
 	--env MYSQL_USER="monitor" \
 	--env MYSQL_PASSWORD="<monitor-pass>" \
-	--env SERVER="com-env-mysql-stack-node01" \
+	--env SERVER="mysql-node01" \
 	debeando/agent-mysql
 ```
 
